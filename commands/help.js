@@ -9,7 +9,7 @@ let {
     ButtonStyle,
     ApplicationCommandOptionType,
 } = require("discord.js");
-let { Owner, Admin } = require("../config/config.json");
+let { Owner, Admin } = require("../config");
 let { Warning, ARROW, COLOR, CROWN, imageUrl } = require("../config/configEmoji.json");
 module.exports = {
     name: 'help',

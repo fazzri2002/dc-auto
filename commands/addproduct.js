@@ -12,7 +12,7 @@ let {
 let list = require("../Schema/list.js");
 let client = require('../index.js');
 let Price = require("../Schema/price.js");
-let { Owner } = require("../config/config.json");
+let { Owner } = require("../config");
 let { Loading, Benar, Salah, WL, DL, BGL } = require("../config/configEmoji.json");
 module.exports = {
     name: 'addproduct',

@@ -1,5 +1,5 @@
 let client = require('../index.js');
-let { CLIENTID, TOKEN } = require("../config/config.json");
+let { CLIENTID, TOKEN } = require("../config");
 let { REST, Routes } = require('discord.js');
 let fs = require('fs');
 

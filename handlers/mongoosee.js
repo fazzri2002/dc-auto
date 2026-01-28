@@ -1,5 +1,5 @@
 let mongoose = require("mongoose");
-let { MongoURL, TOKEN } = require("../config/config.json");
+let { MongoURL, TOKEN } = require("../config");
 
 let connectDB = async (client) => {
     const isMongoString = typeof MongoURL === "string" && (MongoURL.startsWith("mongodb://") || MongoURL.startsWith("mongodb+srv://"));
