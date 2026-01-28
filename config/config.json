@@ -1,0 +1,7 @@
+{
+    "TOKEN": "TOKEN",
+    "MongoURL": "MongoURL",
+    "CLIENTID": "CLIENTID",
+    "Owner": "UserID",
+    "Admin": ["UserID", ""]
+}

@@ -1,0 +1,8 @@
+{
+    "chat.tools.terminal.autoApprove": {
+        "/^cd \"c:\\\\Users\\\\fazzri\\\\Downloads\\\\COSTUM \\(1\\)\" ; git add \\.$/": {
+            "approve": true,
+            "matchCommandLine": true
+        }
+    }
+}
