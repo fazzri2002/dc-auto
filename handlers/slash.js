@@ -1,5 +1,5 @@
 let client = require('../index.js');
-let { CLIENTID, TOKEN } = require("../config/config.json");
+let { CLIENTID, TOKEN } = require("../config");
 let { REST, Routes } = require('discord.js');
 let fs = require('fs');
 
@@ -16,10 +16,16 @@ module.exports = async () => {
             continue;
         }
     };
-    let rest = new REST({ version: '10' }).setToken(TOKEN);
-    await rest.put(Routes.applicationCommands(CLIENTID), { body: slash })
-        .then(() => {
-            console.log(`[SYSTEMS SLASH]`.bgMagenta.bold, `All Commands already registered in your server!`.green.bold);
-        })
-        .catch((err) => console.error(err));
+    if (!TOKEN || TOKEN === 'TOKEN' || !CLIENTID || CLIENTID === 'CLIENTID') {
+        console.log(`[SYSTEMS SLASH]`.bgYellow.bold, `TOKEN or CLIENTID not configured — skipping slash registration.`.yellow);
+        return;
+    }
+
+    try {
+        let rest = new REST({ version: '10' }).setToken(TOKEN);
+        await rest.put(Routes.applicationCommands(CLIENTID), { body: slash });
+        console.log(`[SYSTEMS SLASH]`.bgMagenta.bold, `All Commands already registered in your server!`.green.bold);
+    } catch (err) {
+        console.error(err);
+    }
 }

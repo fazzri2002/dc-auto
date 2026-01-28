@@ -1,5 +1,5 @@
 let { EmbedBuilder, ApplicationCommandOptionType } = require("discord.js");
-let { Owner } = require("../config/config.json");
+let { Owner } = require("../config");
 let { Warning, ARROW, Loading, Benar, Salah, imageUrl, COLOR } = require("../config/configEmoji.json");
 let shop = require("../Schema/shop.js");
 let list = require("../Schema/list.js");

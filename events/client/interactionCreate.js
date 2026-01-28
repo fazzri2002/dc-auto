@@ -1,7 +1,7 @@
 let { PermissionsBitField, EmbedBuilder } = require('discord.js');
 let client = require('../../index');
 let list = require("../../Schema/list.js");
-let { Owner, Admin } = require("../../config/config.json");
+let { Owner, Admin } = require("../../config");
 let { Salah } = require("../../config/configEmoji.json");
 let cooldown = new Map();
 

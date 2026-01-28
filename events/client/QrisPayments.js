@@ -9,7 +9,7 @@ let {
 } = require("discord.js");
 let client = require('../../index.js');
 let QRCode = require("qrcode");
-let { Owner } = require("../../config/config.json");
+let { Owner } = require("../../config");
 let Bal = require("../../Schema/balance.js");
 let shop = require("../../Schema/shop.js");
 let axios = require('axios');

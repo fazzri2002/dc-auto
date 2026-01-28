@@ -7,7 +7,7 @@ let ctesti = require("../../Schema/Channel.js");
 let request = require("request");
 let watcher = {};
 let { Benar, Salah, CROWN, imageUrl, COLOR, ARROW, Warning } = require("../../config/configEmoji.json");
-let { AutoStockChannel, Owner, Admin } = require("../../config/config.json");
+let { AutoStockChannel, Owner, Admin } = require("../../config");
 
 module.exports = {
     name: "AutoStock"
